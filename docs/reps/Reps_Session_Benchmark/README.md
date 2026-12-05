@@ -27,8 +27,8 @@ The expected larger output is 308 recognition records. To run the bundled checks
 ```powershell
 dotnet run -c Release -- --self-test
 ```
+**Verification status:** Successfully compiled and executed using .NET 9 on December 5, 2026. The session self-test passed all seven expected example reports and 2,139 randomized reference reports, including session isolation, END/reuse, sets, NFAs, wildcards, overlapping patterns, branching, loops, 64-member sets, and parallel block processing. Six subsequent performance experiments are documented in [Reps — Concurrent Recognition Across Independent Sessions](Reps_Session_Benchmark_2026-12-05.md).
 
-**Verification status:** the source was inspected, but the C# build and self-tests have not been executed in the authoring environment because a .NET SDK was unavailable there. The examples and expected outputs are inherited from the previous C++ demo. Run the self-test locally before publishing.
 
 ## Rule format
 
