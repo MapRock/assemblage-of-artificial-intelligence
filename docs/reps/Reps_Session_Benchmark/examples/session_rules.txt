@@ -1,0 +1,20 @@
+# Sets: any order, once per session
+set cake cake_ingredients flour eggs sugar butter
+set birdhouse birdhouse_materials wood nails glue
+# One of two correct preparation paths
+nfa cake_procedure
+edge 0 mix_by_hand 1
+edge 0 use_mixer 1
+edge 1 pour 2
+edge 2 bake 3
+report 3 cake_prepared
+end
+# Nondeterministic branching with a common first event
+nfa assembly
+edge 0 start 1
+edge 0 start 2
+edge 1 screw 3
+edge 2 nail 3
+edge 3 inspect 4
+report 4 assembled
+end

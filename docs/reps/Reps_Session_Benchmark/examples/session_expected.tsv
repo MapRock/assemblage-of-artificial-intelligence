@@ -1,0 +1,8 @@
+position	session	symbol	rule	recognition
+8	102	glue	birdhouse	birdhouse_materials
+9	101	butter	cake	cake_ingredients
+10	103	bake	cake_procedure	cake_prepared
+17	104	butter	cake	cake_ingredients
+27	105	inspect	assembly	assembled
+28	106	inspect	assembly	assembled
+33	107	bake	cake_procedure	cake_prepared

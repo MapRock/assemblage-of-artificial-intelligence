@@ -1,0 +1,17 @@
+# TYPE NAME OUTPUT INPUTS...
+sequence disk_problem storage_alert io_high latency_high timeout
+sequence repeated_error retry_alert error error error
+set basket party pizza beer wings
+set overload resource_alert cpu_high memory_high io_high
+# Explicit NFA with nondeterministic branches, loop and reporting states.
+nfa service_problem
+edge 0 request 1
+edge 1 slow 1
+edge 1 slow 2
+edge 2 timeout 3
+edge 1 rejected 4
+report 3 timeout_alert
+report 4 rejection_alert
+end
+# A recognition can itself be supplied as a symbol by the calling system.
+sequence higher_order investigate storage_alert resource_alert

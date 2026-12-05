@@ -1,0 +1,9 @@
+wings noise beer pizza
+io_high latency_high timeout
+cpu_high memory_high
+request slow slow timeout
+request rejected
+error error error error
+storage_alert resource_alert
+:reset
+beer pizza
