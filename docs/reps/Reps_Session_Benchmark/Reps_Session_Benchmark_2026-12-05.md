@@ -262,7 +262,7 @@ There are a few additional qualifications to the results:
 
 ## Significance to the Assemblage
 
-The earlier Reps experiment addressed the feasibility of sustaining an enormous population of little recognizers. This experiment adds a second dimension: exercising the same population of knowledge in thousands of independently evolving situations.
+The [earlier Reps experiment](../Reps_Benchmark/README.md) addressed the feasibility of sustaining an enormous population of little recognizers. This experiment adds a second dimension: exercising the same population of knowledge in thousands of independently evolving situations.
 
 The knowledge represented by the recognizer definitions is reusable. The working state is contextual. There is no need to reproduce a rule simply because another machine, customer, or process instance might encounter the circumstances to which it applies.
 
